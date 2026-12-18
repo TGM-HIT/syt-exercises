@@ -43,7 +43,11 @@ Grundsätzlich gilt die Windows Powershell der Windows Eingabeaufforderung (CMD)
 
 #### VM Installation
 
-Installiere [Ubuntu Server](https://ubuntu.com/download/server) in [VMware](https://www.mikeroysoft.com/post/download-fusion-ws/). Stelle sicher, dass der SSH Server mitinstalliert wird.
+[Vollständige Anleitung](./ubuntu-installation.md)
+
+##### Kurzbeschreibung
+
+Installiere [Ubuntu Server](https://ubuntu.com/download/server) in [VMware](https://pureinfotech.com/download-install-vmware-workstation-pro-free-windows/). Stelle sicher, dass der SSH Server mitinstalliert wird.
 
 Dokumentiere während der Installation den Entscheidungsprozess und erkläre diesen kurz mit eigenen Worten.
 
@@ -153,4 +157,4 @@ Gruppengröße: 1 Person
 
 
 ---
-**Version** *20250202v4*
+**Version** *20261218v5*
